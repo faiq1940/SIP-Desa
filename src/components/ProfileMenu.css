@@ -1,0 +1,129 @@
+.profile-menu-wrap {
+  position: relative;
+}
+
+.profile-pill-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 14px 6px 6px;
+  border-radius: var(--radius-full);
+  color: var(--forest-dark);
+  font-size: 14px;
+  font-weight: 600;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.profile-pill-btn:hover {
+  border-color: rgba(95, 111, 71, 0.45);
+  transform: translateY(-1px);
+}
+
+.profile-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--olive-primary);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.profile-label {
+  max-width: 190px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  right: 0;
+  width: 256px;
+  border-radius: 18px;
+  z-index: 410;
+  overflow: hidden;
+  transform-origin: top right;
+}
+
+.profile-dropdown-head {
+  padding: 14px 16px;
+  background-color: rgba(255, 255, 255, 0.36);
+  border-bottom: 1px solid rgba(153, 164, 135, 0.24);
+}
+
+.profile-dropdown-name {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--forest-dark);
+}
+
+.profile-dropdown-meta {
+  font-size: 12px;
+  color: var(--sage-muted);
+  margin-top: 2px;
+  word-break: break-all;
+}
+
+.profile-dropdown-section {
+  padding: 8px;
+  border-bottom: 1px solid var(--border-card);
+}
+
+.profile-dropdown-caption {
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--sage-muted);
+  padding: 4px 8px 6px;
+}
+
+.profile-dropdown-footer {
+  padding: 8px;
+}
+
+.profile-dropdown-item {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 10px;
+  border: none;
+  border-radius: var(--radius-sm);
+  background: transparent;
+  color: var(--forest-dark);
+  font-size: 13px;
+  font-weight: 500;
+  text-align: left;
+  transition: background-color var(--transition-fast);
+}
+
+.profile-dropdown-item:hover {
+  background-color: rgba(255, 255, 255, 0.72);
+}
+
+.profile-dropdown-item--danger {
+  color: var(--warning-pill-text);
+  font-weight: 600;
+}
+
+.profile-dropdown-item--danger:hover {
+  background-color: rgba(252, 233, 217, 0.72);
+}
+
+@media (max-width: 640px) {
+  .profile-label {
+    display: none;
+  }
+  .profile-pill-btn {
+    padding: 5px 10px 5px 5px;
+    gap: 6px;
+  }
+}

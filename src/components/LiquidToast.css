@@ -1,0 +1,155 @@
+.liquid-toast-stack {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 1300;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+  pointer-events: none;
+  max-width: min(410px, calc(100vw - 32px));
+}
+
+.liquid-toast-card {
+  position: relative;
+  pointer-events: auto;
+  width: 100%;
+  border-radius: 16px;
+  padding: 13px 14px 15px;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  overflow: hidden;
+  color: var(--forest-dark);
+}
+
+.liquid-toast-card--success {
+  background: linear-gradient(
+    136deg,
+    rgba(247, 252, 242, 0.80) 0%,
+    rgba(227, 238, 214, 0.66) 100%
+  );
+  border-color: rgba(255, 255, 255, 0.82);
+}
+
+.liquid-toast-card--warning {
+  background: linear-gradient(
+    136deg,
+    rgba(255, 248, 236, 0.84) 0%,
+    rgba(252, 233, 217, 0.70) 100%
+  );
+  border-color: rgba(255, 232, 200, 0.86);
+}
+
+.liquid-toast-card--error {
+  background: linear-gradient(
+    136deg,
+    rgba(254, 242, 242, 0.86) 0%,
+    rgba(253, 224, 224, 0.72) 100%
+  );
+  border-color: rgba(245, 198, 198, 0.85);
+}
+
+.liquid-toast-orb {
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow:
+    0 6px 14px rgba(48, 58, 34, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.75);
+}
+
+.liquid-toast-orb--info,
+.liquid-toast-orb--success {
+  background: linear-gradient(145deg, #6b7d50, #4e5d38);
+  color: #ffffff;
+}
+
+.liquid-toast-orb--warning {
+  background: linear-gradient(145deg, #d8843b, #b6611b);
+  color: #ffffff;
+}
+
+.liquid-toast-orb--error {
+  background: linear-gradient(145deg, #be4040, #8f2424);
+  color: #ffffff;
+}
+
+.liquid-toast-body {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.liquid-toast-title {
+  font-size: 12.5px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  color: var(--forest-dark);
+}
+
+.liquid-toast-msg {
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.42;
+  color: rgba(52, 62, 38, 0.90);
+}
+
+.liquid-toast-close {
+  border: none;
+  background: rgba(255, 255, 255, 0.45);
+  color: var(--sage-muted);
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.liquid-toast-close:hover {
+  background: rgba(255, 255, 255, 0.85);
+  color: var(--forest-dark);
+}
+
+.liquid-toast-progress {
+  position: absolute;
+  left: 12px;
+  right: 12px;
+  bottom: 4px;
+  height: 2.5px;
+  border-radius: 99px;
+  transform-origin: left center;
+  opacity: 0.65;
+}
+
+.liquid-toast-progress--info,
+.liquid-toast-progress--success {
+  background: linear-gradient(90deg, var(--olive-primary), #8da36a);
+}
+
+.liquid-toast-progress--warning {
+  background: linear-gradient(90deg, #c9732b, #e7a25f);
+}
+
+.liquid-toast-progress--error {
+  background: linear-gradient(90deg, #8f2424, #d25b5b);
+}
+
+@media (max-width: 640px) {
+  .liquid-toast-stack {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+}

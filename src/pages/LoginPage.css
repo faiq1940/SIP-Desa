@@ -1,0 +1,401 @@
+/* ─── Login Page ─── */
+
+.login-page {
+  min-height: 100vh;
+  background: transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+
+
+.login-shell {
+  position: relative;
+  width: 100%;
+  max-width: 880px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow:
+    0 24px 56px -12px rgba(30, 36, 20, 0.22),
+    0 2px 6px rgba(30, 36, 20, 0.08);
+}
+
+/* ─── Left Hero Card ─── */
+
+.login-hero-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 36px 32px 32px;
+  background: url('/home/paemonx/Downloads/react/sistem-pelayanan-desa/src/assets/3.gif') no-repeat center center;
+  background-size: cover;
+  color: rgba(235, 235, 216, 0.95);
+  gap: 28px;
+}
+
+.login-hero-top {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.login-emblem {
+  width: 40px;
+  height: 40px;
+  border-radius: 11px;
+  background-color: var(--olive-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 6px 14px rgba(95, 111, 71, 0.24);
+}
+
+.login-brand-name {
+  font-size: 17px;
+  font-weight: 800;
+  color: rgb(255, 255, 255);
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+
+.login-brand-sub {
+  font-size: 12px;
+  color: rgba(252, 252, 252, 0.875);
+}
+
+.login-hero-title {
+  font-size: 28px;
+  font-weight: 800;
+  color: #fff;
+  letter-spacing: -0.025em;
+  line-height: 1.22;
+  margin: 0;
+}
+
+.login-hero-desc {
+  font-size: 14px;
+  line-height: 1.6;
+  color: rgb(255, 255, 255);
+  margin: 0;
+  max-width: 320px;
+}
+
+
+
+.login-hero-features {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: auto;
+}
+
+.login-hero-feat {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  color: rgba(235, 235, 216, 0.85);
+  padding: 7px 12px;
+  border-radius: 9px;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(4px);
+  width: fit-content;
+}
+
+/* ─── Right Form Card ─── */
+
+.login-form-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 32px 30px;
+  gap: 20px;
+}
+
+/* ─── Tabs ─── */
+
+.login-mode-tabs {
+  display: inline-grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: rgba(235, 235, 216, 0.65);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  padding: 3px;
+}
+
+.login-mode-tab {
+  position: relative;
+  border: none;
+  background: transparent;
+  padding: 6px 13px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--sage-muted);
+  cursor: pointer;
+  transition: color var(--transition-fast);
+}
+
+.login-mode-tab--active {
+  color: var(--forest-dark);
+}
+
+.login-mode-tab-pill {
+  position: absolute;
+  inset: 0;
+  border-radius: 7px;
+  background-color: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 2px 8px rgba(67, 78, 51, 0.10);
+  z-index: 0;
+}
+
+.login-mode-tab-label {
+  position: relative;
+  z-index: 1;
+}
+
+/* ─── Heading & Form ─── */
+
+.login-heading {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--forest-dark);
+  letter-spacing: -0.02em;
+  margin-bottom: 18px;
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.auth-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.auth-label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--forest-dark);
+}
+
+.auth-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.auth-input {
+  width: 100%;
+  height: 44px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-input-muted);
+  background-color: rgba(255, 255, 255, 0.85);
+  color: var(--forest-dark);
+  font-size: 14px;
+  transition:
+    border-color var(--transition-fast),
+    box-shadow var(--transition-fast),
+    background-color var(--transition-fast);
+}
+
+.auth-input--with-icon {
+  padding-right: 44px;
+}
+
+.auth-input::placeholder {
+  color: var(--sage-muted);
+  opacity: 0.72;
+}
+
+.auth-input:focus {
+  outline: none;
+  border-color: var(--olive-primary);
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(95, 111, 71, 0.14);
+}
+
+.auth-eye-btn {
+  position: absolute;
+  right: 8px;
+  width: 32px;
+  height: 32px;
+  border: none;
+  background: transparent;
+  color: var(--sage-muted);
+  border-radius: 7px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.auth-eye-btn:hover {
+  background-color: var(--bg-soft);
+  color: var(--forest-dark);
+}
+
+.auth-checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--sage-muted);
+  font-size: 13px;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.auth-checkbox-label input {
+  accent-color: var(--olive-primary);
+  width: 15px;
+  height: 15px;
+}
+
+.auth-error-box {
+  padding: 11px 14px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(
+    135deg,
+    rgba(254, 240, 240, 0.85) 0%,
+    rgba(253, 224, 224, 0.72) 100%
+  );
+  backdrop-filter: blur(16px) saturate(165%);
+  -webkit-backdrop-filter: blur(16px) saturate(165%);
+  border: 1px solid rgba(229, 169, 169, 0.78);
+  box-shadow:
+    0 8px 18px -6px rgba(143, 36, 36, 0.14),
+    inset 0 1px 0 rgba(255, 255, 255, 0.84);
+  color: var(--danger-text);
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+/* ─── Demo Quick Buttons ─── */
+
+.demo-divider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 12px;
+  font-size: 12px;
+  color: var(--sage-muted);
+}
+
+.demo-divider::before,
+.demo-divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background-color: var(--border-subtle);
+}
+
+.demo-pill-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.demo-pill-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 10px;
+  border-radius: 11px;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: var(--forest-dark);
+  cursor: pointer;
+  transition:
+    border-color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.demo-pill-btn:hover {
+  border-color: var(--olive-primary);
+  color: var(--olive-primary);
+}
+
+.demo-pill-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* ─── Register Two-Col ─── */
+
+.register-two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+/* ─── Responsive ─── */
+
+@media (max-width: 768px) {
+  .login-shell {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+  }
+
+  .login-hero-card {
+    padding: 28px 24px 24px;
+    gap: 18px;
+  }
+
+  .login-hero-title {
+    font-size: 22px;
+  }
+
+  .login-hero-features {
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .login-form-card {
+    padding: 26px 24px 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .login-page {
+    padding: 16px 10px;
+  }
+
+  .login-hero-card {
+    padding: 22px 18px 20px;
+  }
+
+  .login-form-card {
+    padding: 22px 18px 24px;
+  }
+
+  .login-mode-tabs {
+    width: 100%;
+  }
+
+  .register-two-col,
+  .demo-pill-row {
+    grid-template-columns: 1fr;
+  }
+}

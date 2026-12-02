@@ -1,0 +1,224 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background-color: rgba(50, 60, 36, 0.34);
+  backdrop-filter: blur(8px) saturate(140%);
+  -webkit-backdrop-filter: blur(8px) saturate(140%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.modal-card {
+  position: relative;
+  width: 100%;
+  border-radius: 22px;
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  max-height: calc(100vh - 40px);
+  overflow-y: auto;
+}
+
+.modal-card--sm {
+  max-width: 440px;
+}
+
+.modal-card--md {
+  max-width: 480px;
+}
+
+.modal-card--centered {
+  align-items: center;
+  text-align: center;
+}
+
+.modal-icon-circle {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.modal-icon-circle--sage {
+  background-color: var(--bg-pill-sage);
+  color: var(--olive-primary);
+}
+
+.modal-icon-circle--warning {
+  background-color: var(--warning-pill-bg);
+  color: var(--warning-pill-text);
+}
+
+.modal-title {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--forest-dark);
+  line-height: 1.25;
+}
+
+.modal-desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--sage-muted);
+}
+
+.modal-actions-col {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 4px;
+}
+
+.modal-actions-row {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 4px;
+}
+
+.reupload-dropzone {
+  width: 100%;
+  border: 1.5px dashed rgba(107, 119, 87, 0.55);
+  border-radius: var(--radius-lg);
+  padding: 26px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 0.52);
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+  cursor: pointer;
+}
+
+.reupload-dropzone:hover,
+.reupload-dropzone--active {
+  background-color: rgba(243, 245, 236, 0.80);
+  border-color: var(--olive-primary);
+}
+
+.reupload-dropzone-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--forest-dark);
+}
+
+.reupload-dropzone-sub {
+  font-size: 12px;
+  color: var(--sage-muted);
+}
+
+.syarat-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  width: 100%;
+}
+
+.syarat-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  background-color: var(--bg-soft);
+  border: 1px solid var(--sage-border);
+  border-radius: var(--radius-md);
+  padding: 11px 14px;
+}
+
+.syarat-row-label {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--forest-dark);
+}
+
+.syarat-row-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.syarat-tag-btn {
+  border: none;
+  background-color: var(--bg-pill-sage);
+  color: var(--forest-dark);
+  padding: 4px 12px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  transition: background-color var(--transition-fast);
+}
+
+.syarat-tag-btn--optional {
+  background-color: var(--bg-canvas);
+  color: var(--sage-muted);
+}
+
+.syarat-delete-btn {
+  border: none;
+  background: transparent;
+  color: var(--sage-muted);
+  padding: 4px;
+  border-radius: 6px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.syarat-delete-btn:hover {
+  background-color: rgba(143, 36, 36, 0.08);
+  color: var(--danger-text);
+}
+
+.syarat-add-dashed {
+  width: 100%;
+  border: 1.5px dashed var(--sage-border);
+  background-color: var(--bg-surface);
+  color: var(--olive-primary);
+  border-radius: var(--radius-md);
+  padding: 11px 14px;
+  font-size: 13px;
+  font-weight: 600;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.syarat-add-dashed:hover {
+  background-color: var(--bg-soft);
+  border-color: var(--olive-primary);
+}
+
+.syarat-add-inline {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.syarat-add-input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid var(--sage-border);
+  border-radius: var(--radius-md);
+  padding: 10px 12px;
+  font-size: 13.5px;
+  color: var(--forest-dark);
+  background: var(--bg-surface);
+}
+
+@media (max-width: 480px) {
+  .modal-card {
+    padding: 24px 20px;
+  }
+  .modal-actions-row {
+    grid-template-columns: 1fr;
+  }
+}
