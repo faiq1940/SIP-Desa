@@ -36,20 +36,6 @@ npm run dev
 
 ## Integrasi Backend Laravel
 
-Salin `.env.example` menjadi `.env`, lalu sesuaikan:
 
-```env
-VITE_API_BASE_URL=http://127.0.0.1:8000
-VITE_USE_MOCK_API=false
-```
 
-Lapisan `src/services/apiClient.js`, `src/services/authService.js`, dan `src/services/desaService.js` sudah menyiapkan dukungan Laravel Sanctum (`/sanctum/csrf-cookie` dan Bearer Token) untuk endpoint berikut:
 
-- `POST /api/login` & `POST /api/register` & `POST /api/logout`
-- `GET /api/layanan` & `PUT /api/layanan/{id}/syarat`
-- `GET /api/pengajuan` & `POST /api/pengajuan` (`multipart/form-data`)
-- `POST /api/pengajuan/{id}/revisi` (`multipart/form-data`)
-- `POST /api/pengajuan/{id}/kembalikan`
-- `POST /api/pengajuan/{id}/verifikasi`
-- `POST /api/pengajuan/{id}/sahkan`
-- `GET /api/laporan`
