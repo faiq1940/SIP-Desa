@@ -35,7 +35,7 @@ npm run dev
 - **Kepala Desa**: `kades@desa.id` / `password123`
 
 ## Integrasi Backend Laravel
-ada di 
+ada di https://github.com/yare07-dotcom/SIP-Desa_Backend
 
 
 
