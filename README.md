@@ -28,7 +28,7 @@ Aplikasi frontend React untuk **SIP-Desa (Desa Sukamaju)** yang dibuat sesuai ra
 npm install
 npm run dev
 ```
-##DATA BASES##
+## DATA BASES ##
 POSTGREE SQL
 
 ### Kredensial Demo (Mode Lokal)
