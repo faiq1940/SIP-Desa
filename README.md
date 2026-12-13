@@ -3,7 +3,7 @@
 
 # SIP-Desa · Sistem Pelayanan Administrasi Surat Desa
 
-Aplikasi frontend React untuk **SIP-Desa (Desa Sukamaju)** yang dibuat sesuai rancangan di `sistem pelayanan desa.figcraft`, dilengkapi **Halaman Login Menu** di awal sebelum masuk dan lapisan layanan API yang siap disambungkan ke backend **Laravel (Sanctum)**.
+Aplikasi frontend React untuk **SIP-Desa (Desa Sukamaju)** yang dibuat sesuai rancangan di `sistem pelayanan desa.figcraft`, backend **Laravel (Sanctum)**.
 
 ## Fitur Utama
 
@@ -35,7 +35,7 @@ npm run dev
 - **Kepala Desa**: `kades@desa.id` / `password123`
 
 ## Integrasi Backend Laravel
-
+ada di 
 
 
 
